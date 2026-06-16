@@ -1,0 +1,110 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+backend/nul
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+.env.production
+.env.test
+
+# Build outputs
+dist/
+dist-ssr/
+build/
+out/
+*.log
+*.pid
+*.seed
+*.pid.lock
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.turbo/
+.next/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.code-workspace
+*.sublime-workspace
+.history/
+
+# Database
+*.sqlite
+*.sqlite3
+*.db
+*.db-shm
+*.db-wal
+
+# Uploads
+uploads/
+temp/
+tmp/
+
+# ChromaDB
+chroma_data/
+.chroma/
+
+# Reports
+reports/
+*.pdf
+
+# Testing
+coverage/
+.nyc_output/
+.pytest_cache/
+.pytest_cache/
+htmlcov/
+.coverage
+.coverage.*
+
+# OS
+Thumbs.db
+.DS_Store
+*.pem
+*.key
+
+# TypeScript
+*.tsbuildinfo
+tsconfig.tsbuildinfo
+
+# Cache
+.cache/
+.eslintcache
+.node_repl_history
+
+# Misc
+.turbopack/
+.vercel/
+
+# Temporary/Internal Documentation
+*_TESTING.md
+*_TEST.md
+COMPLETION_*.md
+COMPLETION.md
+*_DRAFT.md
+*_WIP.md
+*_TEMP.md
+TODO.md
+NOTES.md
+SCRATCH.md
